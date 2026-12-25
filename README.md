@@ -67,4 +67,4 @@ Python (pandas, scikit-learn), SQL (DuckDB), Power BI, React e TypeScript.
 
 ## Autor
 
-Diogo Bessa
+Diogo Bessa Almeida França de Oliveira
