@@ -4,7 +4,7 @@
     "displayName": "Voos RJ (React)",
     "guid": "voosRJE3B9F18BD1AE439097EB1B865AF7FF2F",
     "visualClassName": "Visual",
-    "version": "1.0.4.0",
+    "version": "1.0.5.0",
     "description": "Dashboard interativo de clima e atrasos nos aeroportos do Rio",
     "supportUrl": "https://github.com/diogobessaft1/atrasos-voos-rio",
     "gitHubUrl": "https://github.com/diogobessaft1/atrasos-voos-rio"
@@ -22,5 +22,5 @@
   "capabilities": "capabilities.json",
   "dependencies": null,
   "stringResources": [],
-  "version": "1.0.4.0"
+  "version": "1.0.5.0"
 }

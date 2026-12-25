@@ -11,6 +11,8 @@ const DEST: Record<string, string> = {
   SBCY: "Cuiabá", SBFI: "Foz do Iguaçu", SBPS: "Porto Seguro", SBNF: "Navegantes", SBJV: "Joinville", SBRP: "Ribeirão Preto", SBUL: "Uberlândia", SBJP: "João Pessoa",
   SBAR: "Aracaju", SBTE: "Teresina", SBSL: "São Luís", SAEZ: "Buenos Aires (Ezeiza)", SABE: "B. Aires Aeroparque", SCEL: "Santiago", SUMU: "Montevidéu",
   SPJC: "Lima", SKBO: "Bogotá", MPTO: "Panamá", LPPT: "Lisboa", LFPG: "Paris", LEMD: "Madri", LIRF: "Roma", KMIA: "Miami", KJFK: "Nova York", EGLL: "Londres", OMDB: "Dubai",
+  SBSJ: "São José dos Campos", SBIL: "Ilhéus", SACO: "Córdoba", SAAR: "Rosário", SAME: "Mendoza", SGAS: "Assunção", SLVR: "Santa Cruz de la Sierra",
+  LPPR: "Porto", EHAM: "Amsterdã", EDDF: "Frankfurt", KIAH: "Houston", KATL: "Atlanta", KDFW: "Dallas", CYYZ: "Toronto", CYUL: "Montreal",
 };
 const SEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 const dia = (s: string) => `${SEM[new Date(s + "T12:00:00").getDay()]}, ${s.slice(8, 10)}/${s.slice(5, 7)}`;
@@ -53,12 +55,12 @@ export default function Atencao({ air, cias }: { air?: string[]; cias?: string[]
   return <div className="atencao">
     <section className="card days">
       <header><h3>Escolha o mês ou o dia</h3><span>clique para filtrar · clique de novo para ver tudo ({PERIODO}) · altura = alertas altos (os dois aeroportos)</span></header>
-      <div className="mrow">{MESES.map((x, i) => <button key={x} className={(m === i ? "on" : "") + (i === faixa ? " view" : "")} aria-pressed={m === i} title={`${nomeMes(x)}: ${int(ALTASMES[i])} alertas altos`} onClick={() => clicaMes(i)}><i style={{ width: `${100 * ALTASMES[i] / MAXMES}%` }} />{nomeMes(x)}</button>)}</div>
+      <div className="mrow">{MESES.map((x, i) => <button key={x} className={(m === i ? "on" : "") + (i === faixa && (m !== null || d !== null) ? " view" : "")} aria-pressed={m === i} title={`${nomeMes(x)}: ${int(ALTASMES[i])} alertas altos`} onClick={() => clicaMes(i)}><i style={{ width: `${100 * ALTASMES[i] / MAXMES}%` }} />{nomeMes(x)}</button>)}</div>
       <div className="daybar">
         <button className="arrow" onClick={() => irDia(d === null ? dias[dias.length - 1] : d - 1)} disabled={d === 0} aria-label="Dia anterior">‹</button>
         <div className={"daystrip" + (geral ? " all" : "")}>{dias.map(i => <button key={i} title={`${dia(D.dias[i])}: ${ALTAS[i]} alertas altos`} className={i === d ? "on" : ""} aria-pressed={i === d} onClick={() => clicaDia(i)}><i style={{ height: Math.max(3, 28 * ALTAS[i] / MAXDIA) }} /><b>{D.dias[i].slice(8)}</b></button>)}</div>
         <button className="arrow" onClick={() => irDia(d === null ? dias[0] : d + 1)} disabled={d === ult} aria-label="Próximo dia">›</button>
-        <strong>{rotulo}</strong>
+        <strong>{rotulo}{m === null && d === null && <small>dias de {nomeMes(MESES[faixa])}</small>}</strong>
       </div>
     </section>
 
