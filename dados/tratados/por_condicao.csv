@@ -1,0 +1,31 @@
+origem;fator;faixa;voos;pct_atrasados;pct_cancelados
+SBGL;chuva;não;54376;13.9;1.6
+SBGL;chuva;sim;5988;19.1;1.8
+SBGL;nevoeiro/névoa;não;56523;14.4;1.6
+SBGL;nevoeiro/névoa;sim;3841;15.8;1.8
+SBGL;teto;1) abaixo de 1500 pés;4238;14.0;1.6
+SBGL;teto;2) 1500 a 5000 pés;16579;14.2;1.5
+SBGL;teto;3) acima ou sem teto;39547;14.6;1.6
+SBGL;trovoada;não;59158;14.1;1.6
+SBGL;trovoada;sim;1206;30.3;2.1
+SBGL;vento;1) abaixo de 10 nós;51916;13.8;1.6
+SBGL;vento;2) 10 a 15 nós;7799;18.0;1.6
+SBGL;vento;3) acima de 15 nós;649;23.9;1.5
+SBGL;visibilidade;1) menos de 5 km;3226;17.8;2.1
+SBGL;visibilidade;2) 5 a 10 km;13469;13.1;1.7
+SBGL;visibilidade;3) 10 km ou mais;43669;14.6;1.5
+SBRJ;chuva;não;26465;11.0;3.2
+SBRJ;chuva;sim;3100;16.6;4.5
+SBRJ;nevoeiro/névoa;não;28280;11.4;3.2
+SBRJ;nevoeiro/névoa;sim;1285;16.2;5.8
+SBRJ;teto;1) abaixo de 1500 pés;2675;13.1;4.4
+SBRJ;teto;2) 1500 a 5000 pés;6868;10.9;2.2
+SBRJ;teto;3) acima ou sem teto;20022;11.6;3.5
+SBRJ;trovoada;não;29069;11.3;3.2
+SBRJ;trovoada;sim;496;28.7;6.5
+SBRJ;vento;1) abaixo de 10 nós;21583;10.5;3.2
+SBRJ;vento;2) 10 a 15 nós;7308;13.8;3.1
+SBRJ;vento;3) acima de 15 nós;674;21.3;8.9
+SBRJ;visibilidade;1) menos de 5 km;898;18.3;6.9
+SBRJ;visibilidade;2) 5 a 10 km;5136;11.2;3.0
+SBRJ;visibilidade;3) 10 km ou mais;23531;11.4;3.2

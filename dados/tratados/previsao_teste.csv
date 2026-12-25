@@ -1,0 +1,6 @@
+﻿,AUC,AP,Brier,acerto_top10,captura_top10
+linha de base,0.6457,0.2188,0.1095,0.2666,0.2045
+só programação e histórico,0.6713,0.2532,0.1076,0.3088,0.2369
++ clima,0.6751,0.2548,0.1074,0.3135,0.2405
++ atrasos recentes (sem clima),0.7254,0.3474,0.1008,0.3999,0.3068
+completo,0.7244,0.3441,0.1011,0.4032,0.3094

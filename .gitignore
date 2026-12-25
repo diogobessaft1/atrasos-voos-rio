@@ -1,0 +1,15 @@
+# pessoal: nunca enviar
+privado/
+# arquivo do Power BI (incluir so depois de revisar)
+*.pbix
+# dados brutos: baixar com baixar_dados.py
+dados/brutos/
+# copia do HTML que ja esta em docs/
+visual_react/voos_rj_dashboard.html
+# copia de texto da ANAC
+Descrição de Variáveis.txt
+node_modules/
+dist/
+.tmp/
+__pycache__/
+~$*

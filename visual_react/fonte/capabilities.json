@@ -1,0 +1,191 @@
+{
+  "dataRoles": [
+    {
+      "displayName": "Aeroporto",
+      "name": "aeroporto",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Companhia",
+      "name": "companhia",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Data",
+      "name": "data",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Hora",
+      "name": "hora",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Chuva",
+      "name": "chuva",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Trovoada",
+      "name": "trovoada",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Faixa de vento",
+      "name": "vento",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Faixa de visibilidade",
+      "name": "visibilidade",
+      "kind": "Grouping"
+    },
+    {
+      "displayName": "Voos",
+      "name": "voos",
+      "kind": "Measure"
+    },
+    {
+      "displayName": "Realizados",
+      "name": "realizados",
+      "kind": "Measure"
+    },
+    {
+      "displayName": "Atrasados",
+      "name": "atrasados",
+      "kind": "Measure"
+    },
+    {
+      "displayName": "Cancelados",
+      "name": "cancelados",
+      "kind": "Measure"
+    }
+  ],
+  "objects": {
+    "state": {
+      "properties": {
+        "tab": {
+          "type": {
+            "text": true
+          }
+        }
+      }
+    }
+  },
+  "dataViewMappings": [
+    {
+      "conditions": [
+        {
+          "aeroporto": {
+            "max": 1
+          },
+          "companhia": {
+            "max": 1
+          },
+          "data": {
+            "max": 1
+          },
+          "hora": {
+            "max": 1
+          },
+          "chuva": {
+            "max": 1
+          },
+          "trovoada": {
+            "max": 1
+          },
+          "vento": {
+            "max": 1
+          },
+          "visibilidade": {
+            "max": 1
+          },
+          "voos": {
+            "max": 1
+          },
+          "realizados": {
+            "max": 1
+          },
+          "atrasados": {
+            "max": 1
+          },
+          "cancelados": {
+            "max": 1
+          }
+        }
+      ],
+      "table": {
+        "rows": {
+          "select": [
+            {
+              "for": {
+                "in": "aeroporto"
+              }
+            },
+            {
+              "for": {
+                "in": "companhia"
+              }
+            },
+            {
+              "for": {
+                "in": "data"
+              }
+            },
+            {
+              "for": {
+                "in": "hora"
+              }
+            },
+            {
+              "for": {
+                "in": "chuva"
+              }
+            },
+            {
+              "for": {
+                "in": "trovoada"
+              }
+            },
+            {
+              "for": {
+                "in": "vento"
+              }
+            },
+            {
+              "for": {
+                "in": "visibilidade"
+              }
+            },
+            {
+              "bind": {
+                "to": "voos"
+              }
+            },
+            {
+              "bind": {
+                "to": "realizados"
+              }
+            },
+            {
+              "bind": {
+                "to": "atrasados"
+              }
+            },
+            {
+              "bind": {
+                "to": "cancelados"
+              }
+            }
+          ],
+          "dataReductionAlgorithm": {
+            "window": {
+              "count": 30000
+            }
+          }
+        }
+      }
+    }
+  ],
+  "privileges": []
+}
